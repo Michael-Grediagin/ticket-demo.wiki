@@ -1,5 +1,4 @@
-## 1. Hybrid Data Ingestion & Seeding Strategy
-
+## 1. 
 To establish AWS RDS PostgreSQL as the central source of truth, data ingestion is structured to separate historical data migration from live transition scheduling.
 
 ### A. Historical Database Seeding (Incumbent Data Export)
